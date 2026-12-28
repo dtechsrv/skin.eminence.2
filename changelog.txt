@@ -1,3 +1,7 @@
+[B]3.0.6[/B]
+Customize power menu
+Fix hidden side menus opening on mouse hover
+
 [B]3.0.5[/B]
 Fix ArtistSlideshow
 Fix SKin Backup

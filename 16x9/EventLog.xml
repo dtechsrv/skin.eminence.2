@@ -58,6 +58,7 @@
         <!-- Menu -->
         <control type="group">
             <visible allowhiddenfocus="true">ControlGroup(9000).HasFocus()</visible>
+            <animation effect="slide" end="-3000,0" time="0" condition="!ControlGroup(9000).HasFocus()">Conditional</animation>
             <include>Dialog_Top</include>
             <include>Dialog_Background</include>
             <include content="Dialog_Top_IconHeader">

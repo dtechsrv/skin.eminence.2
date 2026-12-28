@@ -47,11 +47,13 @@
             <include condition="!Skin.HasSetting(HorizontalMenus)">GlobalOverlay</include>
             <include condition="!Skin.HasSetting(HorizontalMenus)">Dialog_Center</include>
             <visible allowhiddenfocus="true">ControlGroup(9000).HasFocus()</visible>
+            <animation effect="slide" end="-3000,0" time="0" condition="!ControlGroup(9000).HasFocus()">Conditional</animation>
             <include>Animation_FadeIn</include>
             <include>Animation_FadeOut</include>
         </control>
         <control type="group">
             <visible allowhiddenfocus="true">ControlGroup(9000).HasFocus()</visible>
+            <animation effect="slide" end="-3000,0" time="0" condition="!ControlGroup(9000).HasFocus()">Conditional</animation>
             <include condition="!Skin.HasSetting(HorizontalMenus)">Dialog_Center_Def</include>
             <include condition="Skin.HasSetting(HorizontalMenus)">Dialog_Top</include>
             <include condition="Skin.HasSetting(HorizontalMenus)">Dialog_Background</include>

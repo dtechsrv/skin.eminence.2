@@ -173,6 +173,7 @@
                     <!-- BUTTONS -->
                     <control type="grouplist" id="9000">
                         <visible allowhiddenfocus="true">ControlGroup(9000).HasFocus()</visible>
+                        <animation effect="slide" end="-3000,0" time="0" condition="!ControlGroup(9000).HasFocus()">Conditional</animation>
                         <left>pad</left>
                         <width>100%</width>
                         <bottom>30</bottom>
