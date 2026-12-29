@@ -58,7 +58,8 @@
                             <width>100%</width>
                             <label>10000</label>
                             <altlabel>[COLOR=Selected]$LOCALIZE[10000][/COLOR]</altlabel>
-                            <usealttexture>ControlGroup(8000).HasFocus(8001)</usealttexture>
+                            <onfocus>SetProperty(SettingsSection,8001)</onfocus>
+                            <usealttexture>String.IsEqual(Window.Property(SettingsSection),8001)</usealttexture>
                             <alttexturenofocus colordiffuse="$VAR[HighlightColor]">common/white-50.png</alttexturenofocus>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
@@ -68,7 +69,8 @@
                             <width>100%</width>
                             <label>31020</label>
                             <altlabel>[COLOR=Selected]$LOCALIZE[31020][/COLOR]</altlabel>
-                            <usealttexture>ControlGroup(8000).HasFocus(8002)</usealttexture>
+                            <onfocus>SetProperty(SettingsSection,8002)</onfocus>
+                            <usealttexture>String.IsEqual(Window.Property(SettingsSection),8002)</usealttexture>
                             <alttexturenofocus colordiffuse="$VAR[HighlightColor]">common/white-50.png</alttexturenofocus>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
@@ -78,7 +80,8 @@
                             <width>100%</width>
                             <label>15100</label>
                             <altlabel>[COLOR=Selected]$LOCALIZE[15100][/COLOR]</altlabel>
-                            <usealttexture>ControlGroup(8000).HasFocus(8005)</usealttexture>
+                            <onfocus>SetProperty(SettingsSection,8005)</onfocus>
+                            <usealttexture>String.IsEqual(Window.Property(SettingsSection),8005)</usealttexture>
                             <alttexturenofocus colordiffuse="$VAR[HighlightColor]">common/white-50.png</alttexturenofocus>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
@@ -88,7 +91,8 @@
                             <width>100%</width>
                             <label>31127</label>
                             <altlabel>[COLOR=Selected]$LOCALIZE[31127][/COLOR]</altlabel>
-                            <usealttexture>ControlGroup(8000).HasFocus(8007)</usealttexture>
+                            <onfocus>SetProperty(SettingsSection,8007)</onfocus>
+                            <usealttexture>String.IsEqual(Window.Property(SettingsSection),8007)</usealttexture>
                             <alttexturenofocus colordiffuse="$VAR[HighlightColor]">common/white-50.png</alttexturenofocus>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
@@ -98,7 +102,8 @@
                             <width>100%</width>
                             <label>31126</label>
                             <altlabel>[COLOR=Selected]$LOCALIZE[31126][/COLOR]</altlabel>
-                            <usealttexture>ControlGroup(8000).HasFocus(8008)</usealttexture>
+                            <onfocus>SetProperty(SettingsSection,8008)</onfocus>
+                            <usealttexture>String.IsEqual(Window.Property(SettingsSection),8008)</usealttexture>
                             <alttexturenofocus colordiffuse="$VAR[HighlightColor]">common/white-50.png</alttexturenofocus>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
@@ -108,7 +113,8 @@
                             <width>100%</width>
                             <label>31210</label>
                             <altlabel>[COLOR=Selected]$LOCALIZE[31210][/COLOR]</altlabel>
-                            <usealttexture>ControlGroup(8000).HasFocus(8003)</usealttexture>
+                            <onfocus>SetProperty(SettingsSection,8003)</onfocus>
+                            <usealttexture>String.IsEqual(Window.Property(SettingsSection),8003)</usealttexture>
                             <alttexturenofocus colordiffuse="$VAR[HighlightColor]">common/white-50.png</alttexturenofocus>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
@@ -118,7 +124,8 @@
                             <width>100%</width>
                             <label>$LOCALIZE[31219]</label>
                             <altlabel>[COLOR=Selected]$LOCALIZE[31219][/COLOR]</altlabel>
-                            <usealttexture>ControlGroup(8000).HasFocus(8009)</usealttexture>
+                            <onfocus>SetProperty(SettingsSection,8009)</onfocus>
+                            <usealttexture>String.IsEqual(Window.Property(SettingsSection),8009)</usealttexture>
                             <alttexturenofocus colordiffuse="$VAR[HighlightColor]">common/white-50.png</alttexturenofocus>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
@@ -128,7 +135,8 @@
                             <width>100%</width>
                             <label>31198</label>
                             <altlabel>[COLOR=Selected]$LOCALIZE[31198][/COLOR]</altlabel>
-                            <usealttexture>ControlGroup(8000).HasFocus(8006)</usealttexture>
+                            <onfocus>SetProperty(SettingsSection,8006)</onfocus>
+                            <usealttexture>String.IsEqual(Window.Property(SettingsSection),8006)</usealttexture>
                             <alttexturenofocus colordiffuse="$VAR[HighlightColor]">common/white-50.png</alttexturenofocus>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
@@ -138,7 +146,8 @@
                             <width>100%</width>
                             <label>31170</label>
                             <altlabel>[COLOR=Selected]$LOCALIZE[31170][/COLOR]</altlabel>
-                            <usealttexture>ControlGroup(8000).HasFocus(8099)</usealttexture>
+                            <onfocus>SetProperty(SettingsSection,8099)</onfocus>
+                            <usealttexture>String.IsEqual(Window.Property(SettingsSection),8099)</usealttexture>
                             <alttexturenofocus colordiffuse="$VAR[HighlightColor]">common/white-50.png</alttexturenofocus>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
@@ -163,7 +172,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <!-- Customise Home Menu -->
                         <control type="button" id="8102">
@@ -172,7 +181,7 @@
                             <onclick>RunScript(script.skinshortcuts,type=manage,menu=mainmenu)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <!-- Fallback Widget -->
                         <control type="button" id="8103">
@@ -185,7 +194,7 @@
                             <onclick>RunScript(script.skinshortcuts,type=skinstring,skinPath=home.fallbackwidget,skinLabel=home.fallbackwidget.name,skinType=home.fallbackwidget.type,skinTarget=home.fallbackwidget.target)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
 
                         <!-- Replace Fallback with Image -->
@@ -197,7 +206,7 @@
                             <onclick condition="!String.IsEmpty(Skin.String(widget.background.fallback))">Skin.Reset(widget.background.fallback)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         
                         <!-- Widget Info Box -->
@@ -210,7 +219,7 @@
                             <onclick>Skin.ToggleSetting(home.hidewidgetbox)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <!-- Widget Posters -->
                         <control type="button" id="8106">
@@ -225,7 +234,7 @@
                             <onclick condition="!String.IsEqual(Skin.String(home.widgetposters),$LOCALIZE[31166]) + !String.IsEqual(Skin.String(home.widgetposters),$LOCALIZE[31153]) + !String.IsEqual(Skin.String(home.widgetposters),$LOCALIZE[31154]) + Skin.HasSetting(home.hidewidgetbox)">Skin.SetString(home.widgetposters,$LOCALIZE[31154])</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <!-- Widget DiscArt -->
                         <control type="radiobutton" id="8107">
@@ -237,7 +246,7 @@
                             <onclick>Skin.ToggleSetting(home.showdiscart)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <!-- Don't hide the menu when widgets are focused -->
                         <control type="radiobutton" id="8104">
@@ -248,7 +257,7 @@
                             <onclick>Skin.ToggleSetting(widgets.donthidemenu)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
 
                         <!-- Auto-play Trailers -->
@@ -260,7 +269,7 @@
                             <onclick>Skin.ToggleSetting(home.autoplaytrailers)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                          <!-- Auto-play Delay -->
                         <control type="button" id="8181">
@@ -281,7 +290,7 @@
                             <onclick condition="String.IsEqual(Skin.String(home.autoplaytrailers.delay),00)">Skin.SetString(home.autoplaytrailers.delay,01)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001) + Skin.HasSetting(home.autoplaytrailers)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001) + Skin.HasSetting(home.autoplaytrailers)</visible>
                         </control>
 
                         <!-- Div SHOWCASE-->
@@ -290,7 +299,7 @@
                             <height>72</height>
                             <texture border="30">common/div.png</texture>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <control type="label" id="8122">
                             <width>100%</width>
@@ -298,7 +307,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <control type="radiobutton" id="8123">
                             <width>100%</width>
@@ -308,7 +317,7 @@
                             <onclick>Skin.ToggleSetting(DisableShowcase)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <control type="button" id="8124">
                             <width>100%</width>
@@ -316,7 +325,7 @@
                             <onclick>ActivateWindow(1130)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         
                         
@@ -328,7 +337,7 @@
                             <height>72</height>
                             <texture border="30">common/div.png</texture>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <control type="label" id="8109">
                             <width>100%</width>
@@ -336,7 +345,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <!-- Header Icon -->
                         <control type="button" id="8110">
@@ -347,7 +356,7 @@
                             <onclick condition="!String.IsEmpty(Skin.String(home.headericon))">Skin.Reset(home.headericon)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <!-- Header Icon Text -->
                         <control type="button" id="8111">
@@ -357,7 +366,7 @@
                             <onclick>Skin.SetString(home.headertext)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <!-- Main Header Text -->
                         <control type="button" id="8112">
@@ -367,7 +376,7 @@
                             <onclick>Skin.SetString(home.mainheadertext)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <!-- Div -->
                         <control type="image" id="8113">
@@ -375,7 +384,7 @@
                             <height>72</height>
                             <texture border="30">common/div.png</texture>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <control type="label" id="8114">
                             <width>100%</width>
@@ -383,7 +392,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <!-- Transparent Home Bar -->
                         <control type="radiobutton" id="8115">
@@ -394,7 +403,7 @@
                             <onclick>Skin.ToggleSetting(home.transparent)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <!-- Home Style -->
                         <control type="button" id="8116">
@@ -407,7 +416,7 @@
                             <onclick condition="String.IsEqual(Skin.String(home.style),$LOCALIZE[31182])">Skin.SetString(home.style,$LOCALIZE[31180])</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
                         <!-- Disable Player Controls -->
                         <control type="radiobutton" id="8117">
@@ -418,7 +427,7 @@
                             <onclick>Skin.ToggleSetting(home.disableplayercontrols)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8001)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
                         </control>
 
 
@@ -430,7 +439,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8002)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8002)</visible>
                         </control>
                         <!-- Fanart -->
                         <control type="radiobutton" id="8202">
@@ -443,7 +452,7 @@
                             <onclick condition="String.IsEqual(Skin.String(fanart.opacity),100)">Skin.SetString(fanart.opacity,90)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8002)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8002)</visible>
                         </control>
                         <!-- Show background video -->
                         <control type="radiobutton" id="8203">
@@ -454,7 +463,7 @@
                             <onclick>Skin.ToggleSetting(background.showvideo)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8002)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8002)</visible>
                         </control>
                         <!-- Show background music -->
                         <control type="radiobutton" id="8204">
@@ -465,7 +474,7 @@
                             <onclick>Skin.ToggleSetting(background.showvisualisation)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8002)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8002)</visible>
                         </control>
                         <!-- Animate Fanart -->
                         <control type="radiobutton" id="8205">
@@ -476,7 +485,7 @@
                             <onclick>Skin.ToggleSetting(background.animate)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8002)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8002)</visible>
                         </control>
                         <!-- Overlay -->
                         <control type="button" id="8206">
@@ -487,7 +496,7 @@
                             <onclick condition="!String.IsEmpty(Skin.String(global.background)) + !Skin.HasSetting(EnableColorFilter)">Skin.Reset(global.background)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8002)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8002)</visible>
                         </control>
                         <control type="radiobutton" id="8209">
                             <width>100%</width>
@@ -503,7 +512,7 @@
                             <onclick>Skin.ToggleSetting(EnableColorFilter)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8002)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8002)</visible>
                         </control>
                         <!-- Fallback Fanart -->
                         <control type="button" id="8207">
@@ -514,7 +523,7 @@
                             <onclick condition="!String.IsEmpty(Skin.String(background.fallback))">Skin.Reset(background.fallback)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8002)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8002)</visible>
                         </control>
                         <!-- Fanart Opacity -->
                         <control type="button" id="8208">
@@ -535,7 +544,7 @@
                             <onclick condition="String.IsEqual(Skin.String(fanart.opacity),20)">Skin.SetString(fanart.opacity,10)</onclick> -->
                             <label2 fallback="90%">$INFO[Skin.String(fanart.opacity),, %]</label2>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8002)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8002)</visible>
                         </control>
 
                         <!-- MUSIC VIDEO OSD -->
@@ -546,11 +555,11 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                         </control>
                         <!-- Show Info -->
                         <control type="radiobutton" id="8308" description="Show Info">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -561,7 +570,7 @@
                         </control>
                         <!-- Show Notification -->
                         <control type="radiobutton" id="8317" description="Show notifications">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -572,7 +581,7 @@
                         </control>
                         <!-- Show Notification -->
                         <control type="radiobutton" id="8318" description="Show top header text when paused or seeking">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -583,7 +592,7 @@
                         </control>
                         <!-- Show ClearARt -->
                         <control type="radiobutton" id="8319" description="Show clearart with seekbar">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -595,7 +604,7 @@
 
                         <!-- Auto close osd -->
                         <control type="radiobutton" id="8349" description="Auto closes OSD">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -629,7 +638,7 @@
                             <height>72</height>
                             <texture border="30">common/div.png</texture>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                         </control>
                         <!-- Music -->
                         <control type="label" id="8301">
@@ -638,10 +647,10 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                         </control>
                         <control type="radiobutton" id="8302" description="Show Fanart">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -652,7 +661,7 @@
                             <onclick>Skin.ToggleSetting(musicvis.fanartfallback)</onclick>
                         </control>
                         <control type="radiobutton" id="8303" description="Use artist slideshow">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -662,7 +671,7 @@
                             <onclick>Skin.ToggleSetting(ArtistSlideShow.Enabled)</onclick>
                         </control>
                         <control type="radiobutton" id="8304" description="Show visualisation with slideshow">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -673,7 +682,7 @@
                             <enable>Skin.HasSetting(musicvis.fanartfallback) | Skin.HasSetting(ArtistSlideShow.Enabled)</enable>
                         </control>
                         <control type="radiobutton" id="8305" description="Animate Artist slideshow">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -684,7 +693,7 @@
                             <enable>Skin.HasSetting(musicvis.fanartfallback) | Skin.HasSetting(ArtistSlideShow.Enabled)</enable>
                         </control>
                         <control type="radiobutton" id="8309" description="Video Lyrics">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -698,7 +707,7 @@
                             <enable>System.HasAddon(script.cu.lrclyrics)</enable>
                         </control>
                         <control type="radiobutton" id="8311" description="Show colour overlay">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -708,7 +717,7 @@
                             <onclick>Skin.ToggleSetting(ShowOSDDiffuseColors)</onclick>
                         </control>
                         <control type="radiobutton" id="8312" description="Show scrolling background text">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -718,7 +727,7 @@
                             <onclick>Skin.ToggleSetting(ShowOSDScrollingText)</onclick>
                         </control>
                         <control type="radiobutton" id="8323" description="Codec info with art">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -728,7 +737,7 @@
                             <onclick>Skin.ToggleSetting(furniture.showmusicvisflags)</onclick>
                         </control>
                         <control type="radiobutton" id="8313" description="Black Screen when Controls / Info / Lyrics not shown">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -738,7 +747,7 @@
                             <onclick>Skin.ToggleSetting(OSDBlackScreen)</onclick>
                         </control>
                         <control type="radiobutton" id="8314" description="Automatically show visualisation when playing songs">
-                            <visible>ControlGroup(8000).HasFocus(8003)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8003)</visible>
                             <width>100%</width>
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
@@ -755,7 +764,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8007)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8007)</visible>
                         </control>
                         <!-- Disable Clock -->
                         <control type="radiobutton" id="8701">
@@ -766,7 +775,7 @@
                             <selected>!Skin.HasSetting(disable.clockheader)</selected>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8007)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8007)</visible>
                         </control>
                         <!-- Disable Weather -->
                         <control type="radiobutton" id="8702">
@@ -778,7 +787,7 @@
                             <enable>!Skin.HasSetting(disable.clockheader)</enable>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8007)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8007)</visible>
                         </control>
                         <!-- Disable Header -->
                         <control type="radiobutton" id="8703">
@@ -789,7 +798,7 @@
                             <selected>!Skin.HasSetting(disable.mainheader)</selected>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8007)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8007)</visible>
                         </control>
                         <!-- Switch between All/Unwatched media counter -->
                         <control type="radiobutton" id="8704">
@@ -801,7 +810,7 @@
                             <selected>Skin.HasSetting(header.mainheadercount)</selected>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8007)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8007)</visible>
                         </control>
                         <!-- Match header tile to highlight color -->
                         <control type="radiobutton" id="8705">
@@ -812,7 +821,7 @@
                             <selected>Skin.HasSetting(header.colormatch)</selected>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8007)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8007)</visible>
                         </control>
                         <!-- Header tile follows library location -->
                         <control type="radiobutton" id="8706">
@@ -823,7 +832,7 @@
                             <selected>Skin.HasSetting(header.tilefollowsnode)</selected>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8007)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8007)</visible>
                         </control>
 
                         <!-- COLORS -->
@@ -833,7 +842,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8008)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8008)</visible>
                         </control>
                         <!-- Main Color -->
                         <control type="button" id="8801">
@@ -844,7 +853,7 @@
                             <onclick>ActivateWindow(1141)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8008)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8008)</visible>
                         </control>
                         <!-- Second Color -->
                         <control type="button" id="8802">
@@ -855,7 +864,7 @@
                             <onclick>ActivateWindow(1141)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8008)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8008)</visible>
                         </control>
                         <!-- Reset Colors -->
                         <control type="button" id="8803">
@@ -865,7 +874,7 @@
                             <onclick>Skin.Reset(HighlightColor2)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8008)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8008)</visible>
                         </control>
                         <!-- Tile Colors -->
                         <control type="radiobutton" id="8804">
@@ -876,7 +885,7 @@
                             <selected>Skin.HasSetting(home.tilecolor)</selected>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8008)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8008)</visible>
                         </control>
                         <control type="radiobutton" id="8805">
                             <width>100%</width>
@@ -887,7 +896,7 @@
                             <height>72</height>
                             <include>Defs_OptionButton</include>
                             <enable>Skin.HasSetting(home.tilecolor)</enable>
-                            <visible>ControlGroup(8000).HasFocus(8008)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8008)</visible>
                         </control>
 
                         <!-- LIBRARY -->
@@ -897,7 +906,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <!-- Media Flags -->
                         <control type="radiobutton" id="8502">
@@ -908,7 +917,7 @@
                             <onclick>Skin.ToggleSetting(furniture.showflags)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <!-- Media Flags -->
                         <control type="radiobutton" id="8503">
@@ -920,7 +929,7 @@
                             <enable>Skin.HasSetting(furniture.showflags)</enable>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <!-- Alphabet Strip -->
                         <control type="radiobutton" id="8542">
@@ -931,7 +940,7 @@
                             <onclick>Skin.ToggleSetting(furniture.alphabet)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                             <enable>!Skin.HasSetting(global.widescreen) | !Skin.HasSetting(furniture.showflags)</enable>
                         </control>
                         <!-- Show Path in Info Dialog -->
@@ -943,7 +952,7 @@
                             <onclick>Skin.ToggleSetting(InfoShowPath)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <!-- Show Additional Labels in Lists-->
                         <control type="radiobutton" id="8504">
@@ -954,7 +963,7 @@
                             <onclick>Skin.ToggleSetting(lists.dontshowextralabels)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <!-- Show User Ratings -->
                         <control type="radiobutton" id="8505">
@@ -966,7 +975,7 @@
                             <enable>!Skin.HasSetting(lists.dontshowextralabels)</enable>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <!-- Hub Plot -->
                         <control type="radiobutton" id="8506">
@@ -977,7 +986,7 @@
                             <onclick>Skin.ToggleSetting(furniture.hidehubplot)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <!-- Overlay Plot -->
                         <control type="radiobutton" id="8507">
@@ -988,7 +997,7 @@
                             <onclick>Skin.ToggleSetting(furniture.overlayinfo)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <!-- Switch Positions -->
                         <control type="radiobutton" id="8516">
@@ -999,7 +1008,7 @@
                             <selected>Skin.HasSetting(SwitchSides)</selected>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <!-- Landscape Artwork -->
                         <control type="radiobutton" id="8509">
@@ -1008,7 +1017,7 @@
                             <label>$LOCALIZE[31280]</label>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                             <onclick>Skin.ToggleSetting(artwork.landscape)</onclick>
                             <selected>Skin.HasSetting(artwork.landscape)</selected>
                         </control>
@@ -1018,7 +1027,7 @@
                             <height>72</height>
                             <texture border="30">common/div.png</texture>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <control type="label" id="8511">
                             <width>100%</width>
@@ -1026,7 +1035,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <control type="radiobutton" id="8512">
                             <radioposx>settingsradioposx</radioposx>
@@ -1036,7 +1045,7 @@
                             <selected>!Skin.HasSetting(Indicator.Watched)</selected>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <control type="radiobutton" id="8513">
                             <radioposx>settingsradioposx</radioposx>
@@ -1046,7 +1055,7 @@
                             <selected>!Skin.HasSetting(Indicator.New)</selected>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <control type="radiobutton" id="8514">
                             <radioposx>settingsradioposx</radioposx>
@@ -1056,7 +1065,7 @@
                             <selected>!Skin.HasSetting(Indicator.Resume)</selected>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         <control type="radiobutton" id="8515">
                             <radioposx>settingsradioposx</radioposx>
@@ -1066,7 +1075,7 @@
                             <selected>Skin.HasSetting(Indicator.UnWatchedEpisodes)</selected>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8005)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8005)</visible>
                         </control>
                         
                         
@@ -1078,7 +1087,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8006)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8006)</visible>
                         </control>
                         <control type="radiobutton" id="8602">
                             <width>100%</width>
@@ -1090,7 +1099,7 @@
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8006)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8006)</visible>
                         </control>
                         <control type="radiobutton" id="86021">
                             <width>100%</width>
@@ -1100,7 +1109,7 @@
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8006) + System.HasAddon(plugin.video.themoviedb.helper)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8006) + System.HasAddon(plugin.video.themoviedb.helper)</visible>
                         </control>
                         <control type="radiobutton" id="8603">
                             <width>100%</width>
@@ -1112,7 +1121,7 @@
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8006)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8006)</visible>
                         </control>
                         <control type="radiobutton" id="8604">
                             <width>100%</width>
@@ -1124,7 +1133,7 @@
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8006)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8006)</visible>
                         </control>
                         <control type="radiobutton" id="8605">
                             <width>100%</width>
@@ -1136,7 +1145,7 @@
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8006)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8006)</visible>
                         </control>
                         <control type="radiobutton" id="8606">
                             <width>100%</width>
@@ -1148,7 +1157,7 @@
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8006)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8006)</visible>
                         </control>
                         <control type="radiobutton" id="8607">
                             <width>100%</width>
@@ -1160,7 +1169,7 @@
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8006)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8006)</visible>
                         </control>
                         <control type="radiobutton" id="8611">
                             <width>100%</width>
@@ -1172,7 +1181,7 @@
                             <radioposx>settingsradioposx</radioposx>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8006)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8006)</visible>
                         </control>
 
                         <!-- EXTRAS / PANELS -->
@@ -1182,7 +1191,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
                         <!-- Info Line -->
                         <control type="radiobutton" id="8913">
@@ -1193,7 +1202,7 @@
                             <onclick>Skin.ToggleSetting(furniture.hidesortinfo)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
                         <!-- Object Shadows -->
                         <control type="radiobutton" id="8902">
@@ -1207,7 +1216,7 @@
                             <onclick>AlarmClock(setfo,SetFocus(8902),00:00,silent)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
                         <!-- Dialog Shadows -->
                         <control type="radiobutton" id="8910">
@@ -1221,7 +1230,7 @@
                             <onclick>AlarmClock(setfo,SetFocus(8910),00:00,silent)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
                         <!-- Wide Screen -->
                         <control type="radiobutton" id="8903">
@@ -1235,7 +1244,7 @@
                             <onclick>AlarmClock(setfo,SetFocus(8903),00:00,silent)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
                         <!-- Side Labels -->
                         <control type="radiobutton" id="8911">
@@ -1247,7 +1256,7 @@
                             <enable>!Skin.HasSetting(global.widescreen)</enable>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
                         <!-- Div Extras Label -->
                         <control type="image" id="8904">
@@ -1255,7 +1264,7 @@
                             <height>72</height>
                             <texture border="30">common/div.png</texture>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
                         <control type="label" id="8905">
                             <width>100%</width>
@@ -1263,7 +1272,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
                         <!-- Vertical Menus -->
                         <control type="radiobutton" id="8917">
@@ -1274,7 +1283,7 @@
                             <onclick>Skin.ToggleSetting(HorizontalMenus)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
                         <!-- Kiosk -->
                         <control type="radiobutton" id="8906">
@@ -1285,7 +1294,7 @@
                             <onclick>Skin.ToggleSetting(KioskMode)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
                         <!-- Customise Shutdown Menu -->
                         <control type="button" id="8907">
@@ -1294,12 +1303,12 @@
                             <onclick>RunScript(script.skinshortcuts,type=manage,menu=powermenu)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
                         <!-- Startup Video -->
                         <control type="button" id="8908">
                             <width>100%</width>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
                             <label>31184</label>
@@ -1317,7 +1326,7 @@
                             <onclick condition="Skin.String(BusySpinner,Kitty)">Skin.SetString(BusySpinner,Dots)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
                         
                         <control type="radiobutton" id="8918">
@@ -1328,7 +1337,7 @@
                             <onclick>Skin.ToggleSetting(DebugInfo)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8009)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>
                         </control>
 
                         <!-- RESET -->
@@ -1338,7 +1347,7 @@
                             <height>72</height>
                             <font>Font-ListInfo-Small-Bold</font>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8099)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8099)</visible>
                         </control>
                         <!-- Backup -->
                         <!-- <control type="button" id="8997">
@@ -1346,7 +1355,7 @@
                             <label>31161</label>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8099)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8099)</visible>
                         </control> -->
                         <!-- Restore -->
                         <!-- <control type="button" id="8998">
@@ -1354,7 +1363,7 @@
                             <label>31162</label>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8099)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8099)</visible>
                         </control> -->
                         <!-- Reset Skin to Defaults -->
                         <control type="button" id="8999">
@@ -1367,7 +1376,7 @@
                             <onclick>RunScript(script.skinshortcuts,type=resetall)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
-                            <visible>ControlGroup(8000).HasFocus(8099)</visible>
+                            <visible>String.IsEqual(Window.Property(SettingsSection),8099)</visible>
                         </control>
                     </control>
                 </control>
