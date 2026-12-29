@@ -2,6 +2,7 @@
 Customize power menu
 Fix hidden side menus opening on mouse hover
 Fix settings category buttons extending under the right panel
+Keep selected section in Skin Settings when focus is lost
 
 [B]3.0.5[/B]
 Fix ArtistSlideshow
