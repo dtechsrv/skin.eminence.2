@@ -1,3 +1,12 @@
+4.2.0
+- Add Kodi 21 (Omega) compatibility
+- Make TMDb Helper optional, add optional autocompletion
+- Fix invalid include warning in icon views
+- Fix hidden side menus opening on mouse hover
+- Fix misaligned Favourites window layout
+- Fix settings category buttons extending under the right panel
+- Keep selected section in Skin Settings when focus is lost
+
 4.0.0
 - Remove ExtendedInfo
 - Remove XBMC. prefix

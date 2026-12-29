@@ -7,7 +7,7 @@
     <onload condition="String.IsEmpty(Skin.String(home.headertext))">Skin.SetString(home.headertext,$LOCALIZE[10000])</onload>
     <onload condition="String.IsEmpty(Skin.String(home.widgetposters))">Skin.SetString(home.widgetposters,$LOCALIZE[31153])</onload>
     <onload condition="Skin.HasSetting(EnableColorFilter) + String.IsEmpty(Skin.String(global.background))">Skin.SetString(global.background,special://skin/extras/backgrounds/overlays/pattern0.jpg)</onload>
-    <onload condition="String.IsEmpty(Skin.String(home.autoplaytrailers.delay))">Skin.SetString(home.autoplaytrailers.delay,05)</onload>
+    <onunload>RunScript(script.skinshortcuts,type=buildxml&amp;mainmenuID=9000&amp;group=mainmenu|x1101|x1102|x1103|x1104|x1105|x1106|x1107|x1108|x1109|x1111|x1112|x1113|x1114|x1115|x1116|x1117|x1118|x1119|powermenu)</onunload>
     <include condition="!Skin.HasSetting(store_init)">Defs_Store_Init</include>
     
     <controls>
@@ -178,7 +178,7 @@
                         <control type="button" id="8102">
                             <width>100%</width>
                             <label>31049</label>
-                            <onclick>RunScript(script.skinshortcuts,type=manage,menu=mainmenu)</onclick>
+                            <onclick>RunScript(script.skinshortcuts,type=manage&amp;group=mainmenu)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
                             <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
@@ -191,7 +191,7 @@
                             <onclick condition="!String.IsEmpty(Skin.String(widget.background.fallback))">Skin.Reset(widget.background.fallback)</onclick>
                             <onclick condition="!String.IsEmpty(Skin.String(home.fallbackwidget.node))">Skin.Reset(home.fallbackwidget.node)</onclick>
                             <onclick>SetProperty(home.fallbackwidget.name,$INFO[Skin.String(home.fallbackwidget.name)],home)</onclick>
-                            <onclick>RunScript(script.skinshortcuts,type=skinstring,skinPath=home.fallbackwidget,skinLabel=home.fallbackwidget.name,skinType=home.fallbackwidget.type,skinTarget=home.fallbackwidget.target)</onclick>
+                            <onclick>RunScript(script.skinshortcuts,type=widgets&amp;grouping=widget&amp;skinWidgetPath=home.fallbackwidget&amp;skinWidget=home.fallbackwidget.node&amp;skinWidgetName=home.fallbackwidget.name&amp;skinWidgetType=home.fallbackwidget.type&amp;skinWidgetTarget=home.fallbackwidget.target)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
                             <visible>String.IsEqual(Window.Property(SettingsSection),8001)</visible>
@@ -1300,7 +1300,7 @@
                         <control type="button" id="8907">
                             <width>100%</width>
                             <label>31183</label>
-                            <onclick>RunScript(script.skinshortcuts,type=manage,menu=powermenu)</onclick>
+                            <onclick>RunScript(script.skinshortcuts,type=manage&amp;group=powermenu)</onclick>
                             <height>72</height>
                             <include>Defs_OptionButton</include>
                             <visible>String.IsEqual(Window.Property(SettingsSection),8009)</visible>

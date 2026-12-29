@@ -463,10 +463,9 @@
                 <onfocus>SetProperty(MenuFocus,9002,Home)</onfocus>
                 <orientation>horizontal</orientation>
                 <!-- Hack for Extended Info and Notification property setting -->
-                <onclick condition="String.StartsWith(Container(9002).ListItem.Property(action),ActivateWindow) + !String.Contains(Container(9002).ListItem.Property(action),MyFavourites) + !String.Contains(Container(9002).ListItem.Property(action),DialogButtonMenu) + !String.Contains(Container(9002).ListItem.Property(action),shutdownmenu) + !String.Contains(Container(9002).ListItem.Property(action),favourites)">SetProperty(FO9001,2,home)</onclick>
-                <onclick condition="!String.IsEmpty(Container(9002).ListItem.Property(action))">$INFO[Container(9002).ListItem.Property(action)]</onclick>
-                <onclick condition="String.IsEmpty(Container(9002).ListItem.Property(action))">$INFO[Container(9002).ListItem.Property(path)]</onclick>
-                <onclick condition="!String.StartsWith(Container(9002).ListItem.Property(action),ActivateWindow) + !String.StartsWith(Container(9002).ListItem.Property(path),ActivateWindow)">SetFocus(9000)</onclick>
+                <onclick>SetFocus(9000)</onclick>
+                <onclick condition="String.StartsWith(ListItem.Property(path),ActivateWindow) + !String.Contains(ListItem.Property(path),MyFavourites) + !String.Contains(ListItem.Property(path),DialogButtonMenu) + !String.Contains(ListItem.Property(path),shutdownmenu) + !String.Contains(ListItem.Property(path),favourites)">SetProperty(FO9001,2,home)</onclick>
+                <onclick>$INFO[ListItem.Property(path)]</onclick>
                 <itemlayout width="374" height="69">
                     <control type="image">
                         <width>364</width>
@@ -500,7 +499,7 @@
                     </control>
                 </focusedlayout>
                 <content>
-                    <include>skinshortcuts-mainmenu-submenu</include>
+                    <include>skinshortcuts-submenu</include>
                 </content>
             </control>
         </control>
