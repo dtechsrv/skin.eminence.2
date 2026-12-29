@@ -682,14 +682,6 @@
                     <icon>special://skin/extras/icons/year.png</icon>
                     <visible>!System.HasAddon(service.libreelec.settings)</visible>
                 </item>
-                <item id="15">
-                    <description>Games</description>
-                    <label>$LOCALIZE[15016]</label>
-                    <label2>$LOCALIZE[35007] • $LOCALIZE[35234]</label2>
-                    <onclick>activatewindow(GameSettings)</onclick>
-                    <icon>special://skin/extras/icons/games.png</icon>
-                    <visible>!System.HasAddon(service.libreelec.settings)</visible>
-                </item>
                 <item id="19">
                     <description>LibreElec</description>
                     <label>$ADDON[service.libreelec.settings 600]</label>

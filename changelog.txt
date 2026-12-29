@@ -1,3 +1,14 @@
+5.0.0
+- Add Kodi 22 (Piers) compatibility, including missing dialogs and windows
+- Migrate to Skin Shortcuts 3.x
+- Make TMDb Helper optional, add optional autocompletion
+- Fix invalid include warning in icon views
+- Fix home submenu actions and side menu opening unexpectedly
+- Fix hidden side menus opening on mouse hover
+- Fix misaligned Favourites window layout
+- Fix settings category buttons extending under the right panel
+- Keep selected section in Skin Settings when focus is lost
+
 4.0.0
 - Remove ExtendedInfo
 - Remove XBMC. prefix
