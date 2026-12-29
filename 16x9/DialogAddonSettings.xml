@@ -106,7 +106,7 @@
 
             <!-- Default Templates Category -->
             <control type="button" id="10">
-                <width>100%</width>
+                <width>465</width>
                 <include>Defs_OptionButton</include>
             </control>
 
