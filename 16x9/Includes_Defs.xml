@@ -680,7 +680,7 @@
                     <label2>$LOCALIZE[31237][CR]$LOCALIZE[31238]</label2>
                     <onclick>activatewindow(eventlog)</onclick>
                     <icon>special://skin/extras/icons/year.png</icon>
-                    <visible>!System.HasAddon(service.libreelec.settings)</visible>
+                    <visible>!System.HasAddon(service.libreelec.settings) + !System.HasAddon(service.osmc.settings)</visible>
                 </item>
                 <item id="19">
                     <description>LibreElec</description>
@@ -689,6 +689,14 @@
                     <onclick>RunScript(service.libreelec.settings)</onclick>
                     <icon>special://skin/extras/icons/libreelec.png</icon>
                     <visible>System.HasAddon(service.libreelec.settings)</visible>
+                </item>
+                <item id="20">
+                    <description>My OSMC</description>
+                    <label>$ADDON[service.osmc.settings 32047]</label>
+                    <label2>$ADDON[service.osmc.settings 32060] • $ADDON[service.osmc.settings 32052] • $ADDON[service.osmc.settings 32056][CR]$ADDON[service.osmc.settings 32058] • $ADDON[service.osmc.settings 32050] • $ADDON[service.osmc.settings 32048]</label2>
+                    <onclick>RunAddon(service.osmc.settings)</onclick>
+                    <icon>special://skin/extras/icons/osmc.png</icon>
+                    <visible>System.HasAddon(service.osmc.settings)</visible>
                 </item>
 
             </content>

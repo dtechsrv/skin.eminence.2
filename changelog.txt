@@ -8,6 +8,7 @@
 - Fix misaligned Favourites window layout
 - Fix settings category buttons extending under the right panel
 - Keep selected section in Skin Settings when focus is lost
+- Add My OSMC settings tile (replaces Events on OSMC)
 
 4.0.0
 - Remove ExtendedInfo
