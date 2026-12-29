@@ -12,7 +12,7 @@
 			<centerleft>50%</centerleft>
 			<width>favdialogw</width>
 			<bottom>80</bottom>
-			<height>70%</height>
+			<height>532</height>
 			<include>Dialog_Background</include>
 			<include content="Dialog_Top_IconHeader">
 				<param name="label" value="$LOCALIZE[1036]" />
@@ -24,17 +24,14 @@
 				<width>432</width>
 				<height>432</height>
 				<include>Object_FlatBackground</include>
-			</control>
-			<control type="image">
-				<left>bigpad</left>
-				<top>58</top>
-				<width>432</width>
-				<height>432</height>
-				<aspectratio>keep</aspectratio>
-				<texture background="true" fallback="DefaultAddon.png">$INFO[Container(500).ListItem.Icon]</texture>
+				<control type="image">
+					<aspectratio>keep</aspectratio>
+					<texture background="true" fallback="DefaultAddon.png">$INFO[Container(500).ListItem.Icon]</texture>
+				</control>
 			</control>
 			<include content="Dialog_FavouriteList">
 			<param name="id" value="500" />
+			<param name="left" value="472" />
 			<param name="moveid" value="noop" />
 			</include>
 		</control>
