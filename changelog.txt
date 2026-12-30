@@ -1,3 +1,6 @@
+[B]3.0.7[/B]
+Fix empty showcase window and freeze on home menu
+
 [B]3.0.6[/B]
 Customize power menu
 Fix hidden side menus opening on mouse hover
