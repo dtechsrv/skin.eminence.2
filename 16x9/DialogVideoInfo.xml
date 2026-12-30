@@ -663,7 +663,7 @@
 
                         <!-- Video Versions Button -->
                         <control type="button" id="14">
-                            <label>40014</label>
+                            <label>40000</label>
                             <include>Defs_OptionButton3</include>
                             <onfocus>ClearProperty(list)</onfocus>
                             <visible>![String.IsEqual(ListItem.Property(item.type),person) | String.IsEqual(ListItem.Property(item.tmdb_type),person) | String.IsEqual(ListItem.Property(tmdb_type),person)]</visible>
@@ -671,7 +671,7 @@
 
                         <!-- Video Extras Button -->
                         <control type="button" id="15">
-                            <label>40025</label>
+                            <label>40211</label>
                             <include>Defs_OptionButton3</include>
                             <onfocus>ClearProperty(list)</onfocus>
                             <visible>![String.IsEqual(ListItem.Property(item.type),person) | String.IsEqual(ListItem.Property(item.tmdb_type),person) | String.IsEqual(ListItem.Property(tmdb_type),person)]</visible>
