@@ -77,7 +77,7 @@
                     <control type="textbox">
                         <height>120</height>
                         <font>Font-ListInfo</font>
-                        <label>$INFO[RDS.GetLine(3),,[CR]]$INFO[RDS.GetLine(2),,[CR]]$INFO[RDS.GetLine(1),,[CR]]$INFO[RDS.GetLine(0),,[CR]]$INFO[RDS.InfoNews,[COLOR Selected]$LOCALIZE[29916]:[/COLOR] ,[CR]]$INFO[RDS.InfoNewsLocal,[COLOR Selected]$LOCALIZE[29917]:[/COLOR] ,[CR]]$INFO[RDS.InfoSport,[COLOR Selected]$LOCALIZE[29918]:[/COLOR] ,[CR]]$INFO[RDS.InfoWeather,[COLOR Selected]$LOCALIZE[400]:[/COLOR] ,[CR]]$INFO[RDS.InfoOther,[COLOR Selected]$LOCALIZE[29921]:[/COLOR] ,]</label>
+                        <label>$INFO[RDS.GetLine(3),,[CR]]$INFO[RDS.GetLine(2),,[CR]]$INFO[RDS.GetLine(1),,[CR]]$INFO[RDS.GetLine(0),,[CR]]$INFO[RDS.InfoNews,[COLOR Selected]$LOCALIZE[29916]:[/COLOR] ,[CR]]$INFO[RDS.InfoNewsLocal,[COLOR Selected]$LOCALIZE[29917]:[/COLOR] ,[CR]]$INFO[RDS.InfoStock,[COLOR Selected]$LOCALIZE[29920]:[/COLOR] ,[CR]]$INFO[RDS.InfoSport,[COLOR Selected]$LOCALIZE[29918]:[/COLOR] ,[CR]]$INFO[RDS.InfoWeather,[COLOR Selected]$LOCALIZE[400]:[/COLOR] ,[CR]]$INFO[RDS.Infolottery,[COLOR Selected]$LOCALIZE[29919]:[/COLOR] ,[CR]]$INFO[RDS.InfoCinema,[COLOR Selected]$LOCALIZE[19602]:[/COLOR] ,[CR]]$INFO[RDS.InfoHoroscope,[COLOR Selected]$LOCALIZE[29922]:[/COLOR] ,[CR]]$INFO[RDS.InfoOther,[COLOR Selected]$LOCALIZE[29921]:[/COLOR] ,]</label>
                     </control>
                 </control>
             </control>

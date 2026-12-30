@@ -25,65 +25,89 @@
                 <param name="label" value="$LOCALIZE[19069]" />
                 <param name="icon" value="special://skin/extras/icons/livetv.png" />
             </include>
+            <control type="image">
+                <left>14</left>
+                <bottom>46</bottom>
+                <width>16</width>
+                <height>16</height>
+                <texture colordiffuse="ListLabel">common/16-arrow-left.png</texture>
+                <visible>Container(201).HasPrevious</visible>
+            </control>
+            <control type="image">
+                <right>14</right>
+                <bottom>46</bottom>
+                <width>16</width>
+                <height>16</height>
+                <texture colordiffuse="ListLabel" flipx="true">common/16-arrow-left.png</texture>
+                <visible>Container(201).HasNext</visible>
+            </control>
             <control type="grouplist" id="201">
-                <left>bigpad</left>
-                <right>bigpad</right>
+                <left>44</left>
+                <right>44</right>
                 <bottom>bigpad</bottom>
                 <height>69</height>
                 <align>center</align>
-                <itemgap>12</itemgap>
+                <itemgap>8</itemgap>
                 <orientation>horizontal</orientation>
                 <control type="button" id="600">
-                    <width>130</width>
+                    <width min="100">auto</width>
+                    <textoffsetx>12</textoffsetx>
                     <align>center</align>
                     <label>|&lt;&lt;</label>
                     <include>Defs_OptionButton2</include>
                     <onclick>PVR.EpgGridControl(FirstProgramme)</onclick>
                 </control>
                 <control type="button" id="601">
-                    <width>130</width>
+                    <width min="100">auto</width>
+                    <textoffsetx>12</textoffsetx>
                     <align>center</align>
                     <label>-12h</label>
                     <include>Defs_OptionButton2</include>
                     <onclick>PVR.EpgGridControl(-12)</onclick>
                 </control>
                 <control type="button" id="602">
-                    <width>160</width>
+                    <width min="100">auto</width>
+                    <textoffsetx>12</textoffsetx>
                     <align>center</align>
                     <label>$LOCALIZE[19030]</label>
                     <include>Defs_OptionButton2</include>
                     <onclick>PVR.EpgGridControl(CurrentProgramme)</onclick>
                 </control>
                 <control type="button" id="603">
-                    <width>130</width>
+                    <width min="100">auto</width>
+                    <textoffsetx>12</textoffsetx>
                     <align>center</align>
                     <label>+12h</label>
                     <include>Defs_OptionButton2</include>
                     <onclick>PVR.EpgGridControl(+12)</onclick>
                 </control>
                 <control type="button" id="604">
-                    <width>130</width>
+                    <width min="100">auto</width>
+                    <textoffsetx>12</textoffsetx>
                     <align>center</align>
                     <label>&gt;&gt;|</label>
                     <include>Defs_OptionButton2</include>
                     <onclick>PVR.EpgGridControl(LastProgramme)</onclick>
                 </control>
                 <control type="button" id="605">
-                    <width>170</width>
+                    <width min="100">auto</width>
+                    <textoffsetx>12</textoffsetx>
                     <align>center</align>
                     <label>$LOCALIZE[19288]</label>
                     <include>Defs_OptionButton2</include>
                     <onclick>PVR.EpgGridControl(SelectDate)</onclick>
                 </control>
                 <control type="button" id="70040">
-                    <width>140</width>
+                    <width min="100">auto</width>
+                    <textoffsetx>12</textoffsetx>
                     <align>center</align>
                     <label>CH |&lt;</label>
                     <include>Defs_OptionButton2</include>
                     <onclick>PVR.EpgGridControl(FirstChannel)</onclick>
                 </control>
                 <control type="button" id="70041">
-                    <width>150</width>
+                    <width min="100">auto</width>
+                    <textoffsetx>12</textoffsetx>
                     <align>center</align>
                     <label>$LOCALIZE[19029]</label>
                     <include>Defs_OptionButton2</include>
@@ -91,28 +115,32 @@
                     <visible>PVR.IsPlayingTV | PVR.IsPlayingRadio | PVR.IsPlayingEpgTag</visible>
                 </control>
                 <control type="button" id="70042">
-                    <width>140</width>
+                    <width min="100">auto</width>
+                    <textoffsetx>12</textoffsetx>
                     <align>center</align>
                     <label>CH &gt;|</label>
                     <include>Defs_OptionButton2</include>
                     <onclick>PVR.EpgGridControl(LastChannel)</onclick>
                 </control>
                 <control type="button" id="70043">
-                    <width>120</width>
+                    <width min="100">auto</width>
+                    <textoffsetx>12</textoffsetx>
                     <align>center</align>
                     <label>&lt; $LOCALIZE[19141]</label>
                     <include>Defs_OptionButton2</include>
                     <onclick>PVR.EpgGridControl(PreviousGroup)</onclick>
                 </control>
                 <control type="button" id="70044">
-                    <width>120</width>
+                    <width min="100">auto</width>
+                    <textoffsetx>12</textoffsetx>
                     <align>center</align>
                     <label>$LOCALIZE[19141] &gt;</label>
                     <include>Defs_OptionButton2</include>
                     <onclick>PVR.EpgGridControl(NextGroup)</onclick>
                 </control>
                 <control type="button" id="70045">
-                    <width>170</width>
+                    <width min="100">auto</width>
+                    <textoffsetx>12</textoffsetx>
                     <align>center</align>
                     <label>$LOCALIZE[19141]</label>
                     <include>Defs_OptionButton2</include>

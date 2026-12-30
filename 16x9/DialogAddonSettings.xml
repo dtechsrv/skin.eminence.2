@@ -100,7 +100,7 @@
             </control>
             <control type="colorbutton" id="15">
                 <width>100%</width>
-                <colorposx>addonsettingsradioposx</colorposx>
+                <include>Defs_AddonSettingsColorPosX</include>
                 <include>Defs_OptionButton</include>
             </control>
 

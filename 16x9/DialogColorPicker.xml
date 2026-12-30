@@ -24,7 +24,7 @@
                 <left>bigpad</left>
                 <right>bigpad</right>
                 <top>80</top>
-                <bottom>102</bottom>
+                <bottom>120</bottom>
                 <onup>6</onup>
                 <ondown>9001</ondown>
                 <onleft>6</onleft>
@@ -65,7 +65,7 @@
                 <right>8</right>
                 <top>88</top>
                 <width>8</width>
-                <bottom>110</bottom>
+                <bottom>128</bottom>
                 <onleft>6</onleft>
                 <onright>9001</onright>
                 <orientation>vertical</orientation>

@@ -50,4 +50,19 @@
     <constant name="gallerypanelpadw">-118</constant>
     <constant name="musicosdbuttonpad">80</constant>
 
+    <!-- colorposx does not resolve constants -->
+    <include name="Defs_SettingsColorPosX">
+        <colorposx>1167</colorposx>
+        <colorwidth>40</colorwidth>
+        <colorheight>32</colorheight>
+        <texturecolormask>common/circle-pad.png</texturecolormask>
+        <texturecolordisabledmask colordiffuse="Disabled">common/circle-pad.png</texturecolordisabledmask>
+    </include>
+    <include name="Defs_AddonSettingsColorPosX">
+        <colorposx>1205</colorposx>
+        <colorwidth>40</colorwidth>
+        <colorheight>32</colorheight>
+        <texturecolormask>common/circle-pad.png</texturecolormask>
+        <texturecolordisabledmask colordiffuse="Disabled">common/circle-pad.png</texturecolordisabledmask>
+    </include>
 </includes>
