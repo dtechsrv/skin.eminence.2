@@ -12,6 +12,7 @@
 - Fix some cosmetic issues in dialogs
 - Show Versions and Extras buttons only for movies
 - Fix empty showcase window and freeze on home menu
+- Remove mouse from unsupported devices
 
 4.0.0
 - Remove ExtendedInfo
