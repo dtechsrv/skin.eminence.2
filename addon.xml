@@ -15,8 +15,8 @@
         <platform>all</platform>
         <summary lang="en_GB">Clean, clear, simple, modern.</summary>
         <summary lang="it_IT">Pulita, chiara, semplice, moderna.</summary>
-        <disclaimer lang="en_GB">Mouse and Touch device not supported</disclaimer>
-        <disclaimer lang="it_IT">Mouse e dispositivi touch non sono supportati</disclaimer>
+        <disclaimer lang="en_GB">Touchscreens not supported</disclaimer>
+        <disclaimer lang="it_IT">Touchscreen non supportati</disclaimer>
         <description lang="en_GB">Eminence is a skin that aims to be clean, clear, simple and modern.</description>
         <description lang="it_IT">Eminence è una skin che mira ad essere pulita, chiara, semplice e moderna.</description>
         <license>CC-NC-SA 3.0</license>
