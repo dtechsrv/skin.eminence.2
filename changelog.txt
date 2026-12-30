@@ -9,6 +9,7 @@
 - Add My OSMC settings tile (replaces Events on OSMC)
 - Fix some cosmetic issues in dialogs
 - Show Versions and Extras buttons only for movies
+- Fix empty showcase window and freeze on home menu
 
 4.0.0
 - Remove ExtendedInfo
