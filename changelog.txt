@@ -1,9 +1,9 @@
 [B]3.0.7[/B]
 Fix empty showcase window and freeze on home menu
 Remove mouse from unsupported devices
+Add Hungarian and Chinese translations
 
 [B]3.0.6[/B]
-Customize power menu
 Fix hidden side menus opening on mouse hover
 Fix settings category buttons extending under the right panel
 Keep selected section in Skin Settings when focus is lost
