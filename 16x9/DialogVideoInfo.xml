@@ -666,7 +666,7 @@
                             <label>40000</label>
                             <include>Defs_OptionButton3</include>
                             <onfocus>ClearProperty(list)</onfocus>
-                            <visible>![String.IsEqual(ListItem.Property(item.type),person) | String.IsEqual(ListItem.Property(item.tmdb_type),person) | String.IsEqual(ListItem.Property(tmdb_type),person)]</visible>
+                            <visible>String.IsEqual(ListItem.DBType,movie) + ![String.IsEqual(ListItem.Property(item.type),person) | String.IsEqual(ListItem.Property(item.tmdb_type),person) | String.IsEqual(ListItem.Property(tmdb_type),person)]</visible>
                         </control>
 
                         <!-- Video Extras Button -->
@@ -674,7 +674,7 @@
                             <label>40211</label>
                             <include>Defs_OptionButton3</include>
                             <onfocus>ClearProperty(list)</onfocus>
-                            <visible>![String.IsEqual(ListItem.Property(item.type),person) | String.IsEqual(ListItem.Property(item.tmdb_type),person) | String.IsEqual(ListItem.Property(tmdb_type),person)]</visible>
+                            <visible>String.IsEqual(ListItem.DBType,movie) + ![String.IsEqual(ListItem.Property(item.type),person) | String.IsEqual(ListItem.Property(item.tmdb_type),person) | String.IsEqual(ListItem.Property(tmdb_type),person)]</visible>
                         </control>
 
                         <!-- User Rating Button -->

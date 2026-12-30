@@ -8,6 +8,7 @@
 - Keep selected section in Skin Settings when focus is lost
 - Add My OSMC settings tile (replaces Events on OSMC)
 - Fix some cosmetic issues in dialogs
+- Show Versions and Extras buttons only for movies
 
 4.0.0
 - Remove ExtendedInfo
