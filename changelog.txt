@@ -13,6 +13,7 @@
 - Show Versions and Extras buttons only for movies
 - Fix empty showcase window and freeze on home menu
 - Remove mouse from unsupported devices
+- Restore LibreELEC settings window layout
 
 4.0.0
 - Remove ExtendedInfo
