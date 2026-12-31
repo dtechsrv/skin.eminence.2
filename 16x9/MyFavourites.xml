@@ -10,9 +10,9 @@
 			<include>Animation_SlideIn</include>
 			<include>Animation_FadeOut</include>
 			<centerleft>50%</centerleft>
-			<width>favdialogw</width>
-			<bottom>80</bottom>
-			<height>532</height>
+			<width>1792</width>
+			<bottom>100</bottom>
+			<height>676</height>
 			<include>Dialog_Background</include>
 			<include content="Dialog_Top_IconHeader">
 				<param name="label" value="$LOCALIZE[1036]" />
@@ -21,8 +21,8 @@
 			<control type="group">
 				<left>bigpad</left>
 				<bottom>bigpad</bottom>
-				<width>432</width>
-				<height>432</height>
+				<width>576</width>
+				<height>576</height>
 				<include>Object_FlatBackground</include>
 				<control type="image">
 					<aspectratio>keep</aspectratio>
@@ -31,7 +31,8 @@
 			</control>
 			<include content="Dialog_FavouriteList">
 			<param name="id" value="500" />
-			<param name="left" value="472" />
+			<param name="left" value="616" />
+			<param name="width" value="1156" />
 			<param name="moveid" value="noop" />
 			</include>
 		</control>
