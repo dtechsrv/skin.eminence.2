@@ -15,6 +15,7 @@
 - Remove mouse from unsupported devices
 - Restore LibreELEC settings window layout
 - Enlarge favourites window
+- Add Dutch translation
 
 4.0.0
 - Remove ExtendedInfo
